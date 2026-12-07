@@ -1,8 +1,9 @@
 # evotap, the audio tap of the evo framework: the ALSA plugin the player's sound passes
 # through and the reader of its ring. Shipped from its own release, one archive per
 # architecture, verified against the evo release key (keys/release-signing.pub) before
-# anything of it is packed. The core's `tap` crate is pinned to the Glass tag this
-# release was built from (bins/outcast/Cargo.toml).
+# anything of it is packed. The core's `tap` crate follows Glass's main in the manifests
+# (bins/outcast/Cargo.toml), and Cargo.lock names the Glass revision this release was
+# built in.
 NAME=evotap
-VERSION=0.1.1
+VERSION=0.1.2
 REPOSITORY=foonerd/evotap
