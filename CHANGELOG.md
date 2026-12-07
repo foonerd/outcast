@@ -2,6 +2,12 @@
 
 All notable changes to Outcast Uplink. The format follows Keep a Changelog; the versions follow Semantic Versioning.
 
+## [0.1.33] - 2026-12-07
+
+### Changed
+
+- The plugin ships evotap 0.1.2, and the core and the lite are built with its reader. The rings are as they were, so a player that has Glass beside Outcast works whichever of the two is updated first, and nothing in the settings or the audio chain changes. What the new tap brings a player: a ring is never read before it is whole; one-bit audio (DSD, native or over PCM) is measured in even steps and each channel by itself; and the tap keeps room for its stream's buffer in the player's memory, a megabyte for most streams and up to sixteen for the highest DSD rates.
+
 ## [0.1.32] - 2026-11-23
 
 ### Added
