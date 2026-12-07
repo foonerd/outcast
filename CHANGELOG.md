@@ -2,6 +2,12 @@
 
 All notable changes to Outcast Uplink. The format follows Keep a Changelog; the versions follow Semantic Versioning.
 
+## [0.1.34] - 2026-12-07
+
+### Changed
+
+- The changelog line the store shows, plugin/package.json's `changelog`, says what 0.1.33 brought the player: the tap of evotap 0.1.2. It had kept 0.1.32's words under the new number. Nothing in the plugin's code or its components changes.
+
 ## [0.1.33] - 2026-12-07
 
 ### Changed
